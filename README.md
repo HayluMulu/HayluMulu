@@ -1,15 +1,19 @@
 <img src="./assets/hero.svg" width="100%" alt="Haylu Mulu, Full Stack Developer. I build AI tools for bank employees and learning tools for fun." />
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/haylu-mulu-a28a35255/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
   <a href="#side-projects">Side projects</a> &nbsp; · &nbsp;
   <a href="#on-github">On GitHub</a> &nbsp; · &nbsp;
   <a href="#experience">Experience</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/haylu-mulu-a28a35255/">LinkedIn</a>
+  <a href="https://github.com/HayluMulu/HayluMulu/blob/main/README.he.md" lang="he">עברית</a>
 </p>
 
 ## Hey, I’m Haylu 👋
 
-I’m a full stack developer at **Israel Discount Bank** through **Crowdcodes**. I work on an internal AI chat platform used by hundreds of employees. My part spans the whole conversation, from finding the right passage in a SharePoint document to making sure the answer renders smoothly as it streams in.
+**Now** &nbsp; Israel Discount Bank via Crowdcodes &nbsp; · &nbsp; **Previously** &nbsp; Unit 8200  
+**Focus** &nbsp; LLM applications, document retrieval and real-time interfaces
+
+I work on an internal AI chat platform used by hundreds of bank employees. My part spans the whole conversation, from finding the right passage in a SharePoint document to making sure the answer renders smoothly as it streams in.
 
 I like building tools around things I’m trying to get better at. Give me a chess position I misplayed or a bar of music I keep stumbling over, and I’ll probably start thinking about how to turn it into an app.
 
@@ -65,6 +69,9 @@ Visitors are welcome. Please stay off the grass. 🌱
 - Helped start a project on a three-person team and took ownership of its first deployment environment.
 - Automated microservice releases with Docker, Helm and CI/CD on OpenShift. Built features across React, NestJS and MongoDB, including micro-frontends with Module Federation.
 - Wrote a C# component that turned files into HTML so people could read them inside the app.
+
+**Training** &nbsp; / &nbsp; Lapid, Unit 8200 Computer Science School  
+Four months of intensive training in Java, Python and the fundamentals of data engineering.
 
 ## Tools I use
 
