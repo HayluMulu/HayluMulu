@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title description">
+  <title id="title">Haylu Mulu</title>
+  <desc id="description">TypeScript developer. Building for the web. A dark charcoal banner with lime typography and an abstract code motif.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c8ff62" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="420" rx="18" fill="#0b0d0c"/>
+  <rect x="820" y="1" width="459" height="418" rx="18" fill="url(#grid)"/>
+  <path d="M48 67H1232" stroke="#30372e"/>
+  <circle cx="51" cy="36" r="4" fill="#c8ff62"/>
+  <text x="66" y="41" fill="#bcc4b6" font-family="'Courier New',monospace" font-size="13" letter-spacing="2">HAYLUMULU / DEVELOPER</text>
+  <text x="1230" y="41" text-anchor="end" fill="#7c8677" font-family="'Courier New',monospace" font-size="12" letter-spacing="1.6">IDEAS → CODE</text>
+  <text x="48" y="127" fill="#c8ff62" font-family="'Courier New',monospace" font-size="15" letter-spacing="3">HELLO, I'M</text>
+  <text x="44" y="227" fill="#f2f4ef" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="700" letter-spacing="-5">Haylu Mulu<tspan fill="#c8ff62">.</tspan></text>
+  <text x="49" y="278" fill="#bac3b4" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="-.4">TypeScript developer. Building for the web.</text>
+  <path d="M49 328H697" stroke="#30372e"/>
+  <text x="49" y="372" fill="#85907f" font-family="'Courier New',monospace" font-size="13" letter-spacing="1.3">SELECTED PROJECTS &amp; THE CODE BEHIND THEM</text>
+  <g transform="translate(858 107)">
+    <rect x="0" y="0" width="326" height="250" rx="10" fill="#10150f" stroke="#30372e"/>
+    <path d="M0 37H326" stroke="#30372e"/>
+    <circle cx="17" cy="19" r="3" fill="#687261"/>
+    <circle cx="29" cy="19" r="3" fill="#687261"/>
+    <circle cx="41" cy="19" r="3" fill="#687261"/>
+    <text x="309" y="23" text-anchor="end" fill="#85907f" font-family="'Courier New',monospace" font-size="10" letter-spacing="1">H / M</text>
+    <path d="M100 89L53 133L100 177M225 89L272 133L225 177" fill="none" stroke="#c8ff62" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M183 79L145 188" fill="none" stroke="#e1e8d8" stroke-width="8"/>
+    <path d="M24 220H110M220 220H301" stroke="#30372e"/>
+    <text x="163" y="224" text-anchor="middle" fill="#8f9b86" font-family="'Courier New',monospace" font-size="11" letter-spacing="2">TYPESCRIPT</text>
+  </g>
+</svg>
