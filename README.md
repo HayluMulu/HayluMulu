@@ -21,25 +21,23 @@ I like building tools around things I’m trying to get better at. Give me a che
 
 Three apps I’ve built, and the questions behind them. I haven’t published their source code yet.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="./assets/chess.svg" width="100%" alt="Chess coach" />
-      <p><strong>What did I miss?</strong></p>
-      <p>Seeing the best move is easy after the game. I built a chess coach to explore how to spot the same idea next time.</p>
-    </td>
-    <td width="34%" valign="top">
-      <img src="./assets/piano.svg" width="100%" alt="Piano practice" />
-      <p><strong>Why start over?</strong></p>
-      <p>When one bar trips me up, I want to practice that bar. That’s the idea behind my piano learning app.</p>
-    </td>
-    <td width="33%" valign="top">
-      <img src="./assets/poker.svg" width="100%" alt="Poker app" />
-      <p><strong>Was it a good call?</strong></p>
-      <p>In poker, a good decision can still lose the hand. That gap between the choice and the outcome drew me to building a poker app.</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/chess.svg" width="32%" alt="Pixel chess knight" />
+  <img src="./assets/piano.svg" width="32%" alt="Piano keys and notes" />
+  <img src="./assets/poker.svg" width="32%" alt="Pocket aces and chips" />
+</p>
+
+### Chess coach · What did I miss?
+
+Seeing the best move is easy after the game. I built a chess coach to explore how to spot the same idea next time, while the clock is still running.
+
+### Piano practice · Why start over?
+
+When one bar trips me up, I want to practice that bar. That’s the idea behind my piano learning app.
+
+### Poker app · Was it a good call?
+
+In poker, a good decision can still lose the hand. That gap between the choice and the outcome drew me to building a poker app.
 
 ## On GitHub
 
