@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="128" viewBox="0 0 1280 128" role="img" aria-labelledby="title description">
+  <title id="title">Explore the code</title>
+  <desc id="description">Curious about the details? Explore the code on GitHub.</desc>
+  <rect width="1280" height="128" rx="14" fill="#0b0d0c"/>
+  <path d="M48 0V128M1232 0V128" stroke="#30372e"/>
+  <text x="76" y="48" fill="#85907f" font-family="'Courier New',monospace" font-size="12" letter-spacing="2">CURIOUS ABOUT THE DETAILS?</text>
+  <text x="76" y="87" fill="#f2f4ef" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" letter-spacing="-.5">Explore the code.</text>
+  <text x="1157" y="74" text-anchor="end" fill="#c8ff62" font-family="'Courier New',monospace" font-size="16">github.com/HayluMulu</text>
+  <path d="M1180 52H1200V72M1200 52L1178 74" stroke="#c8ff62" stroke-width="2" fill="none"/>
+</svg>
